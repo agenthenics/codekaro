@@ -1,0 +1,44 @@
+.designBody{
+    border: 1px solid black;
+    
+    
+}
+
+/* x axis  */
+.row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 20px; border: 1px solid black; 
+    gap: 10px;
+}
+
+/* main axis */
+.column{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;    
+    align-items: center;
+    margin: 20px; border: 1px solid black; 
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.row .box{
+    border: 1px solid black; 
+    background-color: aquamarine;
+    font-size: larger;
+    padding: 50px;
+    gap: 10px;
+
+}
+
+.column .box{
+    border: 1px solid black; 
+    background-color: rgb(28, 207, 11);
+    font-size: larger;
+    padding: 50px;
+    
+
+}

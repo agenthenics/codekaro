@@ -5,22 +5,25 @@ Online HTML, CSS and JavaScript editor to run code online.
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Practice HTML DOM</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Practice HTML DOM</title>
 </head>
 
-<body>
-  <h1>
-    We are learning coding from code karo 
-  </h1>
-  <p>if your happy click on the button </p>
-<button class="btn btn-success" onclick="happiestbtn()">Happiest</button>
-  <p>
-    Our HTML editor updates the webview automatically in real-time as you write code.
-  </p>
+<body id="dynamicColor">
+    <h1>
+        Click the Button to Change the Background Color!
+    </h1>
+    <p>if your happy click on the button </p>
+    <button onclick="happy()" class="btnsuccess">Change Color</button>
+
+    <p>Random background color Change</p>
+    <button onclick="colorUpgrade()" class="btnerror">Random Colors</button>
+
+    <p>The Hexcolor of the page </p><h3 id="hexColor"></h3>
   <script src="script.js"></script>
+
 </body>
 
 </html>

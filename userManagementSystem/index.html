@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>User Management System</title>
+</head>
+<body>
+    <div class="navbar">
+            <div class="name">
+                BodyGuard's Colony
+            </div>
+            <div class="nav-elements">
+                Get Hire                
+            </div>
+            <div class="nav-elements">
+                About US
+            </div>            
+    </div>
+ 
+    <div class="content">
+        <!-- create add user details -->
+         <p>Username</p>
+         <input type="text" name="username" id="username">
+         <p>mobile</p>
+         <input type="number" name="mobile" id="mobile">
+          <p>Email</p>
+         <input type="email" name="email" id="email">        
+          <!-- <p>about you</p> -->
+         <!-- <input type="text" name="about" max="50" id="aboutyou"> -->
+         <button class="btn-add" onclick="addUsr()" >Add Bodyguard</button>
+    </div>
+       <div class="error-box">
+        Alert Dangerous Situation
+    </div>
+    <div id="user_details" class="user_details">          
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>

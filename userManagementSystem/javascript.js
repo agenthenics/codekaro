@@ -1,6 +1,6 @@
-$(document).ready(function() {
-    hideErrorBox('error-box');
-});
+// $(document).ready(function() {
+//     hideErrorBox('error-box');
+// });
 
 
 let users = [];
@@ -9,12 +9,24 @@ let userContainer = document.getElementById('user_details');
 function clearContainer(){
     userContainer.innerHTML = '';
 }
+
 function showUsers(){
     users.forEach((userObj) => {
     let userDiv = document.createElement('div');
     let name = document.createElement('p');
     let mobile = document.createElement('p');
     let email = document.createElement('p');
+    let deleteBtn = document.createElement('button');
+    deleteBtn.classList.add('delete-btn');
+    deleteBtn.innerText = 'Delete';
+    deleteBtn.addEventListener('click', () => {
+        let index = users.indexOf(userObj);
+        if (index > -1) {
+            users.splice(index, 1);
+            clearContainer();
+            showUsers();
+        }
+    });
     userDiv.classList.add('user');
     name.innerText  = userObj.name;
     mobile.innerText = userObj.mobile;
@@ -23,6 +35,7 @@ function showUsers(){
     userDiv.appendChild(name);
     userDiv.appendChild(mobile);
     userDiv.appendChild(email);
+    userDiv.appendChild(deleteBtn);
     });    
 }
   function showErrorBox(msg,className){

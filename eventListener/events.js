@@ -51,10 +51,10 @@ let helpBot = document.querySelector(".helpBot");
 window.addEventListener("scroll", function() {
    if(window.scrollY > 100){
         helpBot.classList.add('show');
-        searches.classList.add('shrink');
+        searches.classList.add('sticky');
    }else{
     helpBot.classList.remove('show');
-    searches.classList.remove('grow');
+    searches.classList.remove('sticky');
    }
 });
 
@@ -71,6 +71,5 @@ let loader = document.querySelector('.wheel-container');
  window.addEventListener('load', ()=>{
     setTimeout(()=>{        
         loader.classList.add('hidden');
-    }, 1000);
-
+    }, 2000);
 })

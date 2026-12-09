@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Local Storage Example</title>
+</head>
+<body>
+    <!-- local storage example -->
+        <div class="container mx-auto p-4 border border-gray-300 rounded-lg shadow-md">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Tailwind CSS Logo" 
+            class="w-32 h-32 mx-auto mb-4 border-radius-lg shadow-lg width-32 height-32 rounded-full">
+            <h1 class="text-2xl font-bold mb-4">My name is <span id="name"></span>, my age is <span id="age"></span> 
+                and I am a Self Learn <span id="developer"></span> developer</h1>
+            <p>I stay in the shadows, waiting for the right moment to strike.</p>
+            <div class="mb-4">
+                <input type="text" id="nameInput" placeholder="Enter your name" class="border p-2 rounded w-half">
+                <input type="text" id="ageInput" placeholder="Enter your age" class="border p-2 rounded w-half mt-5">
+                <input type="text" id="developerInput" placeholder="Enter your stack" class="border p-2 rounded w-half mt-5">
+                <button id="saveButton"  class="bg-black text-white p-2 rounded mt-2">Save</button>                
+            </div>
+        </div>
+
+        <div class="container mx-auto p-4 border border-gray-300 rounded-lg shadow-md p-4 mt-4">
+            <h2 class="text-xl font-bold mb-4">Session Storage Example</h2>
+            <p>Session storage is similar to local storage, but it is cleared when the page session ends.</p>
+            <div class="mb-4">
+                <button id="incrementButton" class="bg-green-500 text-white p-2 rounded mr-2">Increment</button>
+                <button id="decrementButton" class="bg-red-500 text-white p-2 rounded ">Decrement</button>
+            </div>
+            <div class="mb-4">
+                <p>Counter value: <span id="sessionValue"></span></p>
+            </div>
+
+        </div>
+
+
+    <!-- session with increment and decrement example -->
+     <script src="script.js"></script>
+</body>
+</html>

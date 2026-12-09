@@ -30,33 +30,25 @@ body {
     padding: 10px;
 }
 
-.Searches{
-    /* display: flex;
-    flex-direction: row;    
-    justify-content: center;
-    border: 1px solid rgba(247, 245, 245, 0);
-    border-radius: 20px;
-    margin-left:600px;
-    margin-right:600px;
-    padding: 20px;
-    gap: 100px;
-    background-color: #f8f4f4; */
-
-    position: sticky;
+.Searches{  
     display: flex;
     justify-content: center;
     border-radius: 20px;
     flex-direction: row;
     border-radius: 20px;
-     padding: 20px;
-     gap: 100px;
-     background-color: #f8f4f4;
-    /* margin-left:600px;
-    margin-right:600px; */
+    padding: 20px;
+    gap: 100px;
+    background-color: #f8f4f4;  
+
+}
+
+.sticky {
+    position: sticky;
     top: 0;
-    /* background-color: #f8f7f7; */
     z-index: 1000;
-    flex-shrink: 1;
+    transition: all 0.3s ease-in-out;
+    margin-left: 600px;  
+    margin-right: 600px;
 }
 
 .grow  {
@@ -135,12 +127,23 @@ body {
     border: none;
     position: fixed;
     right: 30px;
-    bottom: 50px;
+    bottom: 150px;
     transform: scale(0);
   }
   .show{
     transform: scale(1);
+  }
 
+  .footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f4f4;
+    padding: 20px;
+    margin-top: 20px;
+    border-top: 0.5px solid #e0e0e0;
+    border-radius: 20px;
+    transition: .3s;    
   }
 
   .wheel-container {

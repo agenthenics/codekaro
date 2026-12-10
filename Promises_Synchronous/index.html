@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Promises</title>
+</head>
+<body>
+    <div class="container mx-auto p-4 border border-gray-300 rounded-lg shadow-md display: row; flex-direction: start-flex; align-items: start;">
+        <div class="logo mb-4">
+            <h1>Quotes Generator</h1>
+        </div>
+        <button id="fetchDataButton" onclick="fetchRandomQuotes()" class="bg-blue-500 text-white p-2 rounded">Fetch Random Quote</button>
+    </div>
+    <div class="result ml-10 mt-4 mr-10 p-4 border border-gray-300 rounded-lg shadow-md">
+        <h2 class="text-xl font-bold mb-4">Random Quote</h2>
+        <p id="quoteText" class="text-gray-700"></p>
+
+    </div>
+
+    <!-- https://randomuser.me/api  create a button that fetches a random user from the API and displays the user's name, email, and picture in a card format. 
+     Use Tailwind CSS for styling. The card should have a shadow and rounded corners. The user's name should be displayed as a heading, the email as a paragraph, and the picture should be displayed above the name and email. Add some padding and margin to the card for better spacing.
+     -->
+
+    <div class="user-card ml-10 mt-4 mr-10 p-4 border border-gray-300 rounded-lg shadow-md">
+        <h2 class="text-xl font-bold mb-4">Quote User</h2>
+        <div id="userCardContent" class="flex flex-col items-center">           
+        </div>
+     <script src="script.js"></script>
+</body>
+</html>

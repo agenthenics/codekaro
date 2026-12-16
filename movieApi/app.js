@@ -4,7 +4,8 @@ let search = document.getElementById('searchInput');
 let searchButton = document.getElementById('searchButton');
 let api = 'https://www.omdbapi.com/?i=tt3896198&apikey=30f1c496';
 let movieDetails = document.getElementById('movieDetails');
-let poster = document.getElementById('poster');
+let poster = document.getElementById('posterImg');
+let worth = document.getElementById('worth');
 let movieDetailsData = document.getElementById('movieDetailsData');
 
 function fetchMoviesStar(imdbRating){
@@ -21,6 +22,22 @@ function fetchMoviesStar(imdbRating){
             }        
           return starsRating;
 }
+
+function worthWatching(imdbRating,worth){
+    let watching='';
+       if(imdbRating >= 8){
+            watching = 'Worth watching'; 
+            worth.style.backgroundColor='Green';
+        }else if(imdbRating >= 6 && imdbRating < 8){
+            watching = 'Twice watchable';
+            worth.style.backgroundColor='orange';
+        }else if(imdbRating < 6){
+            watching = 'Time Waste'; 
+            worth.style.backgroundColor='Red';
+        }
+        return watching;
+}
+
 searchButton.addEventListener('click', () => {
     let movieTitle = search.value;
     api = `https://www.omdbapi.com/?t=${movieTitle}&apikey=30f1c496`;
@@ -40,17 +57,15 @@ searchButton.addEventListener('click', () => {
         let Country = data.Country;      
         let imdbRating = data.imdbRating;
         let imdbVotes = fetchMoviesStar(imdbRating);
-
-        // console.log(imdbVotes);
-        // movieDetails.classList.add('movieDetails');        
-        // movieDetails.style.textAlign = 'center';
-        movieDetails.style=`display: flex;
+        let watching = worthWatching(imdbRating,worth);
+        
+    movieDetails.style=`display: flex;
     justify-content: space-evenly;
     flex-direction: row;
     flex-wrap: wrap;`;
         poster.innerHTML =`<img src="${moviePoster}" class="mx-auto w-half h-auto rounded-2xl" alt="${movieTitle}">
              <h2 class="text-xl font-bold ">${movieTitle} ${imdbVotes}</h2>`;
-        
+        worth.innerText=`${watching}`;
         movieDetailsData.innerHTML = `           
             <h1><strong>Writer:</strong> ${Writer}</h1>
             <h3><strong>Director:</strong> ${Director}</h3>

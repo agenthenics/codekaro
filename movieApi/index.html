@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       
+    <title>Movie Api</title>
+</head>
+<body>
+     <div class="logo">
+            <img src="../images/n.png" class="center">
+    </div>
+    <div class="container text-center mx-auto p-4">  
+        <div class="lines">
+            <p class="text-2xl font-bold">Search unlimited movies, TV shows and more</p>
+            <p class="text-l">Ready to watch? Enter your movie name to check if its a good choice</p>
+        </div>     
+        <div class="">
+            <input type="text" id="searchInput" class="searchInput" placeholder="Search for a movie">
+            <button id="searchButton" class="searchButton" >Search Movie</button>
+        </div>
+        <div class="result text-white mt-4">
+            <!-- <h2 class="text-xl font-bold mb-4">Movie Details</h2> -->
+            <div id="movieDetails" class="rounded-lg shadow-md p-4">
+                <!-- Movie details will be displayed here -->
+                 <div id="poster">
+               
+                 </div>
+                 <div id="movieDetailsData">
+               
+                 </div>
+            </div>
+        </div>
+    </div>     
+</body>
+<script src="app.js"></script>
+</html>

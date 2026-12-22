@@ -1,4 +1,4 @@
-  .circle-plus-btn {
+.circle-plus-btn {
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -12,6 +12,9 @@
     justify-content: center;
     cursor: pointer;
     transition: all 0.2s ease;
+    position: fixed;
+    bottom: 20px;
+    right:20px
   }
 
   .circle-plus-btn:hover {

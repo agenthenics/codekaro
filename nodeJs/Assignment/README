@@ -1,0 +1,34 @@
+Learn how to create your own custom modules, import them into other files, create HTTP servers, and log information using the fs module.
+
+
+Task 1: Create a Mathematical Module
+1. Create a file named mathFunctions.js.
+
+2. Inside this file, create two functions:
+
+->add(a, b): Returns the sum of two numbers.
+
+->subtract(a, b): Returns the difference between two numbers.
+
+3. Export these functions from mathFunctions.js.
+
+Task 2: Use the Mathematical Module in Another File
+1. Create a new file named app.js.
+
+2. Import the functions add and subtract from mathFunctions.js.
+3. Use these functions to:
+
+Add two numbers (e.g., 5 + 3) and log the result.
+
+Subtract two numbers (e.g., 10 - 4) and log the result.
+
+Task 3: Create an HTTP Server to Generate Random Numbers
+1. Create a new file named randomNumberServer.js.
+
+2. Create an HTTP server that:
+
+Generates a random number every 2 seconds.
+
+Sends this number as a response to the client in the form of an HTML page (e.g., Random Number: <random_number>).
+
+3. Use setInterval to generate a random number every 2 seconds.

@@ -43,7 +43,7 @@ setInterval(() => {
 const server = http.createServer((req,res)=>{
         let log = `${localDate} request received from '${req.url}'\n`
         let server_req = `Reqested from IP: `+getLocalIP();
-        fs.appendFile('server.log',`${server_req} \n ${log}`,(err)=>{
+        fs.appendFile('server.txt',`${server_req} \n ${log}`,(err)=>{
                 if(err){
                     console.log(err);
                 }                

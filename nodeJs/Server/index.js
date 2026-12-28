@@ -1,10 +1,6 @@
 const fs = require('fs');
 const http = require('http');
 
-// http.createServer((req, res) => {
-//   res.end('Hello from server 2');
-// }).listen(8000, () => console.log(`Running on port 8000`));
-
 const server = http.createServer((req,res)=>{
         let log = `${Date.now()} request received from '${req.url}'\n`
         fs.appendFile('log.txt',log,()=>{

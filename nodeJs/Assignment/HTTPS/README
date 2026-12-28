@@ -1,0 +1,30 @@
+Understand how to work with URLs, query parameters, and the fs module for logging.
+
+Tasks:
+1. Create an HTTP Server:
+
+Use Node.js to create an HTTP server.
+
+Handle multiple routes (URLs) like /home, /profile, /search, etc.
+
+2. Handle URL Parameters:
+
+Extract query parameters (e.g., /search?name=John&age=25) from incoming requests.
+
+Log the extracted parameters into a log.txt file using the fs module.
+
+3. Logging Requirements:
+
+Log the following details for every request:
+
+Timestamp: When the request was made.
+
+4. URL: The full URL of the request.
+
+Parameters: The extracted query parameters in key-value format.
+
+Testing the Server:
+
+Test the server with multiple URLs and query parameters.
+
+Verify that the logs are written correctly in log.txt.

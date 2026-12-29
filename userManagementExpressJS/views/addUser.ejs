@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Add User</title>
+</head>
+<body>
+    <!-- navigation bar -->
+    <div class="border p-2 flex flex-row justify-between">
+            <h2 class="text-blue text-4xl"><a href="/">Exxon</a></h2>
+            <!-- <button class="border text-white-600 rounded-xl bg-green-400 p-2 m-2">Add Exxon Emp</button> -->
+    </div>   
+
+    <div class="mt-20 max-w-lg mx-auto p-4 border rounded-xl"> 
+        <form action="/save" method="post">
+            <input type="text" name="username" class="w-full p-2 mt-4 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500"  placeholder="Enter Username"/>
+            <input type="email" name="email" class="w-full p-2 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500"  placeholder="Enter Email"/>
+            <input type="number" name="age" min="18" max="65"  class="w-full p-2 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Enter Age"/>
+            <input type="number" name="mobile"  class="w-full p-2 mb-4 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Enter Phone number"/>
+            <input type="text" name="url"  class="w-full p-2 mb-4 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Provide User Picture Url"/>
+
+            <button type="submit"  class="p-3 mt-4 rounded-lg w-half text-white-900 bg-violet-500 hover:bg-violet-600" >Add User</button>
+        </form> 
+    </div>
+  
+    <% if(usersCount>0){ %>
+        <div class="grid gap-6 p-6 sm:grid-cols-2 lg:grid-cols-3">
+        <% for(let i=0; i<users.length ;i++){ %>
+        <div class="overflow-hidden rounded-xl border bg-white text-center shadow-lg">
+        <img class="h-32 w-full object-cover" alt="Cover"
+            src="https://images.unsplash.com/photo-1789392266314-f8bfcd442f21?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+        <img class="relative mx-auto -mt-14 size-28 rounded-full border-4 border-white object-cover" alt="Ashish"
+            src="<%= users[i].url %>">
+        <div class="p-4">
+            <p class="text-xl font-bold text-gray-800"><%= users[i].username %>, <%= users[i].age %></p>
+            <p class="text-sm text-gray-500"><%= users[i].email %></p>
+            <p class="text-sm text-gray-500"><%= users[i].mobile %></p>
+        </div>
+
+        <a href="/edit/<%= i %>/post"  aria-label="EDIT user" title="EDIT"
+                        class="cursor-pointer rounded-full p-2 text-green-600 transition hover:bg-pink-50 hover:text-pink-700">
+                    <i class="fa-solid fa-trash" aria-hidden="true"></i>EDIT
+        </a>
+      <form action="/delete" method="post" onsubmit="return confirm('Delete this user?')">
+                <input type="hidden" name="id" value="<%= i %>">
+                <button type="submit" aria-label="Delete user" title="Delete"
+                        class="cursor-pointer rounded-full p-2 text-red-600 transition hover:bg-red-50 hover:text-red-700">
+                    <i class="fa-solid fa-trash" aria-hidden="true"></i>DELETE
+                </button>
+        </form>
+            
+       
+        </div>
+         <%}%>
+        </div>
+    <% }else{ %>
+            <div class="mx-auto max-w-sm border rounded-lg m-2  p-4">
+                <h1>No user Found! Add Some</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius repellendus ducimus quibusdam!</p>
+            </div>
+        <% } %>
+    
+
+
+       
+</body>
+<script >
+
+//     function myFunction(){
+//   console.log('hello');
+// }
+
+// myFunction() 
+    </script>
+ 
+<!-- focus:outline-2 focus:outline-offset-2 focus:outline-violet-500  -->
+</html>

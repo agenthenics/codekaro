@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Edit User</title>
+</head>
+<body>
+    <!-- navigation bar -->
+    <div class="border p-2 flex flex-row justify-between">
+            <h2 class="text-blue text-4xl"><a href="/">Exxon</a></h2>            
+    </div>   
+
+    <div class="mt-20 max-w-lg mx-auto p-4 border rounded-xl"> 
+        <img class="relative mx-auto -mt-14 size-28 rounded-full border-4 border-white object-cover" alt="<%= editData?.[0]?.url %>"
+            src="<%= editData?.[0]?.url %>">
+            
+        <form action="/updateUser/<%= id%>" method="post">
+            <input type="text" name="username" value="<%= editData?.[0]?.username %>" class="w-full p-2 mt-4 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500"  placeholder="Enter Username"/>
+            <input type="email" name="email" value="<%= editData?.[0]?.email %>" class="w-full p-2 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500"  placeholder="Enter Email"/>
+            <input type="number" name="age" min="18" max="65" value="<%= editData?.[0]?.age %>"  class="w-full p-2 mb-2 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Enter Age"/>
+            <input type="number" name="mobile" value="<%= editData?.[0]?.mobile %>" class="w-full p-2 mb-4 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Enter Phone number"/>
+            <input type="text" name="url" value="<%= editData?.[0]?.url %>" class="w-full p-2 mb-4 focus:border-sky-500 focus:outline focus:outline-sky-500" placeholder="Provide User Picture Url"/>
+
+            <button type="submit"  class="p-3 mt-4 rounded-lg w-half text-white-900 bg-violet-500 hover:bg-violet-600" >Update User</button>
+        </form> 
+    </div>
+</body>
+</html>
